@@ -1,0 +1,12 @@
+name = "Boisperdu"
+author = "Boisperdu"
+version = "0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b05d48858ee5de101e32f7ee08679946443cd9adbf72303312481fe9600caf25"
+
+[versions]
+minecraft = "1.21.1"
