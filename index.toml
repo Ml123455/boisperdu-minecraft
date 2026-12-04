@@ -2,15 +2,15 @@ hash-format = "sha256"
 
 [[files]]
 file = "saves/Boisperdu/level.dat"
-hash = "43737b0744222e2452ea6fe4005bb472748dd95c1431913609d6967e2c0fdfae"
+hash = "7efd296f186c0d6b30a6bf4f6edeed8d0fa6f7894a5290f15a542d73a92dfd39"
 
 [[files]]
 file = "saves/Boisperdu/DIM-1/data/raids.dat"
-hash = "c519ff4965e8478fa953f2058d16e63a5cd83e2b0a642df3f9c74e09ad3bfeb1"
+hash = "3a91605611137251abd265138d5e8d06d6524e4dfa5ee19e450242f39229ac95"
 
 [[files]]
 file = "saves/Boisperdu/DIM1/data/raids_end.dat"
-hash = "c519ff4965e8478fa953f2058d16e63a5cd83e2b0a642df3f9c74e09ad3bfeb1"
+hash = "3a91605611137251abd265138d5e8d06d6524e4dfa5ee19e450242f39229ac95"
 
 [[files]]
 file = "saves/Boisperdu/data/chunks.dat"
@@ -18,7 +18,7 @@ hash = "7929cf0b046addefca5091025d539a02c1d3c8bf266905d35412caa5156ac8bf"
 
 [[files]]
 file = "saves/Boisperdu/data/raids.dat"
-hash = "c519ff4965e8478fa953f2058d16e63a5cd83e2b0a642df3f9c74e09ad3bfeb1"
+hash = "3a91605611137251abd265138d5e8d06d6524e4dfa5ee19e450242f39229ac95"
 
 [[files]]
 file = "saves/Boisperdu/entities/r.-1.-1.mca"
@@ -34,7 +34,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "saves/Boisperdu/entities/r.0.0.mca"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "765d5a5c4526aedf4a46f3abf6dc682a1e9a76904c9d48ee6156554cacd31110"
 
 [[files]]
 file = "saves/Boisperdu/poi/r.-1.-1.mca"
@@ -54,16 +54,16 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "saves/Boisperdu/region/r.-1.-1.mca"
-hash = "0f9ab50e6f1e7bddbe382e6409ab42d4653a5f61d1e855221310926f1ce7c711"
+hash = "8ca98b1ab1e96ea3002cbe96dc5ae2c934e381999489f6aee19c2c880790bba7"
 
 [[files]]
 file = "saves/Boisperdu/region/r.-1.0.mca"
-hash = "01e8f225ca76fd80c73be50acacd8c241967c54afab007480c8cf8d0b96f3c21"
+hash = "71cfbd8d7f1b56541212fb5568693467bf8a0d129b523c717c0533d6d21948cb"
 
 [[files]]
 file = "saves/Boisperdu/region/r.0.-1.mca"
-hash = "5c95682d3b32c11fb988a380a62a3a940af2807c62113fc355d24475f4b71af1"
+hash = "c407b6ecf5d85693a16a6f0a0b8407477f7c2b3cd6389cc08ef2759d9a3a44e5"
 
 [[files]]
 file = "saves/Boisperdu/region/r.0.0.mca"
-hash = "b1a68a9cbb44c88ca971b45a2e9322d5344a8e5585e21249a46fcf28f47841ba"
+hash = "556b34085180fc54d639daf6aed52e607b42d83e503af0c6192e98a4bc8e051c"
