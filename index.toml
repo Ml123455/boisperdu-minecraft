@@ -2,15 +2,15 @@ hash-format = "sha256"
 
 [[files]]
 file = "saves/Boisperdu/level.dat"
-hash = "e6d4bf636206a0149a6ccee513e6c184feb907c6db56da9b031a8dd26a2f796e"
+hash = "bd1409ee806dcb74f8729107758a27133542c821484ecf4a44d5d58ead7cc4a7"
 
 [[files]]
 file = "saves/Boisperdu/DIM-1/data/raids.dat"
-hash = "026a8ebe101186c74deca5c84b1aad2d5d74afea5d5624cdc7694b6b9736e386"
+hash = "4953d65dd50251ee9886841194a4147af259efef03361a4a9cd71ef0b9e92fe8"
 
 [[files]]
 file = "saves/Boisperdu/DIM1/data/raids_end.dat"
-hash = "026a8ebe101186c74deca5c84b1aad2d5d74afea5d5624cdc7694b6b9736e386"
+hash = "4953d65dd50251ee9886841194a4147af259efef03361a4a9cd71ef0b9e92fe8"
 
 [[files]]
 file = "saves/Boisperdu/data/chunks.dat"
@@ -18,52 +18,52 @@ hash = "7929cf0b046addefca5091025d539a02c1d3c8bf266905d35412caa5156ac8bf"
 
 [[files]]
 file = "saves/Boisperdu/data/raids.dat"
-hash = "026a8ebe101186c74deca5c84b1aad2d5d74afea5d5624cdc7694b6b9736e386"
+hash = "4953d65dd50251ee9886841194a4147af259efef03361a4a9cd71ef0b9e92fe8"
 
 [[files]]
 file = "saves/Boisperdu/entities/r.-1.-1.mca"
-hash = "7d692f6f60f89f0387cd44a327a46c1adf860c398649c10cd28fceaf99619472"
+hash = "d395dc461c3b486c1f765cee45563287b66dbd306ccf5aa6d975258daad6129c"
 
 [[files]]
 file = "saves/Boisperdu/entities/r.-1.0.mca"
-hash = "48121a1e21d3cd57e1c32ce870f8b161dbef6ca16539f2ee453d3468464cad9b"
+hash = "82f0e90118bc1f06a1f59d5934126132d6c477d1a2bca4bc835ab1a6a3d6381a"
 
 [[files]]
 file = "saves/Boisperdu/entities/r.0.-1.mca"
-hash = "3979b334da088b1bd675f704fe70c2e115b634880a40ef8a199cb7d82a29931f"
+hash = "05d15e2cfb09067f56f0cc22797f40bc87b13b8ee99db49549c567395cdb7b15"
 
 [[files]]
 file = "saves/Boisperdu/entities/r.0.0.mca"
-hash = "6f1df317e82193765165d92ac98144eb5ba5f5b2d5c86e68b789e4a7c7540352"
+hash = "e5c4af8b3623a213ccbf9a273ae9255f4a1d4c1e7ea078b24d8ae3135ab4d164"
 
 [[files]]
 file = "saves/Boisperdu/poi/r.-1.-1.mca"
-hash = "84f1a3a7efef48d10f6b1cae26c33a101880c2d48210c75c2969b8c497f3851c"
+hash = "ab20247724e502bfaeb4b94935bc96cb32ae5aad14c338ba28a0686817303fea"
 
 [[files]]
 file = "saves/Boisperdu/poi/r.-1.0.mca"
-hash = "e208392b3413e9c18ca57631dd957cb0f4d1a526a33609f61ffbde885cb42bee"
+hash = "a19ca6e6837c627e712330ea1ef9d423922e2ef9990e144081dd0e52e462df2c"
 
 [[files]]
 file = "saves/Boisperdu/poi/r.0.-1.mca"
-hash = "015ec5781168619f78feeddead27f1aa7029820b364397a256ae353381e5180e"
+hash = "60fe4561474bfa18c2807859bfa6442df00e51c9ab3b94d3d026a2a870f4b905"
 
 [[files]]
 file = "saves/Boisperdu/poi/r.0.0.mca"
-hash = "f8ed75ec8f84388f35acd16ea106a652fef7e77103b65ba734924d6c893a3a74"
+hash = "da69d3e6c2aed6d497f602596db22a248ce287d570d88172888f092c9342789f"
 
 [[files]]
 file = "saves/Boisperdu/region/r.-1.-1.mca"
-hash = "b6c2ece552ad4c8d4ecc4dc251639ca36ef49110b1f0e5924a8ea37c4653547b"
+hash = "08ff6cc16b322cb2e4aef11c85d8a8f5caf2cbe96ac74185e04eaea7e87621a4"
 
 [[files]]
 file = "saves/Boisperdu/region/r.-1.0.mca"
-hash = "219fb9bf7ae708fb5fe6996182ef92ba1cbe98e008b20dbdd208e988e8082780"
+hash = "a92992ab770f5bd8cd52f68dc7be4d6afb55e5bd325038fa4c107af6b2d9a574"
 
 [[files]]
 file = "saves/Boisperdu/region/r.0.-1.mca"
-hash = "292c43cbcf7afd21ffbda2b32ba719fc9714501c917ef146f0efc4ffcc57048b"
+hash = "c4ab9aa1305cdb8107b40184d3fc432206d180b4c9b446e49c83ea043a6e2c23"
 
 [[files]]
 file = "saves/Boisperdu/region/r.0.0.mca"
-hash = "7f912706eb3e24b8bf0207b657797cc98716df06bc7d8a8fd6e6083a835561a3"
+hash = "fdca56f2016691232ad42fb626baca956b4fae3420bb37c05a2b9f9043faf611"
